@@ -31,3 +31,4 @@
 /Users/fredrikandersson/Projects/ChargeAmps/MaintananceServer/MainteneceAPI/obj/Debug/net10.0/MainteneceAPI.pdb
 /Users/fredrikandersson/Projects/ChargeAmps/MaintananceServer/MainteneceAPI/obj/Debug/net10.0/MainteneceAPI.genruntimeconfig.cache
 /Users/fredrikandersson/Projects/ChargeAmps/MaintananceServer/MainteneceAPI/obj/Debug/net10.0/ref/MainteneceAPI.dll
+/Users/fredrikandersson/Projects/ChargeAmps/MaintananceServer/MainteneceAPI/obj/Debug/net10.0/MainteneceAPI.sourcelink.json
