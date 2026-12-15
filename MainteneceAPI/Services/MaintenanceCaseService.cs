@@ -4,6 +4,7 @@ using MainteneceAPI.Models;
 namespace MainteneceAPI.Services;
 
 // Start: dotnet run
+// Start: dotnet run --launch-profile http
 
 public sealed class MaintenanceCaseService : IMaintenanceCaseService
 {
